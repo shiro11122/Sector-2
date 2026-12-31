@@ -1,0 +1,18 @@
+config_version=5
+[application]
+config/name="Sector2"
+run/main_scene="res://ui/main_menu.tscn"
+config/features=PackedStringArray("4.3", "Mobile")
+[display]
+window/size/viewport_width=960
+window/size/viewport_height=540
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+[rendering]
+renderer/rendering_method="mobile"
+textures/vram_compression/import_etc2_astc=true
+[input_devices]
+sensors/enable_gyroscope=true
+[autoload]
+Game="*res://game.gd"
+Net="*res://network/auto_online.gd"

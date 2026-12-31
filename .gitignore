@@ -1,0 +1,5 @@
+.godot/
+*.uid
+build/
+assets/models/*.png*
+assets/models/*.jpg*
